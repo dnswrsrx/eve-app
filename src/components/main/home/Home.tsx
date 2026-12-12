@@ -22,6 +22,7 @@ const Home = (): JSX.Element => {
       <div className="home__maintenance">
         <p>
           We have recently decided to make this website totally FREE and available to everyone.
+          You do not need to log in to use the site.
         </p>
         <p>
           If you have a subscription, it will not be renewed and
